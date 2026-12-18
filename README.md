@@ -1,6 +1,8 @@
 # About Me:
 I make software for fun
 
+Computer science student at San José State University (graduating December 2027) and software team member on Spartan Racing, SJSU's Formula SAE team. Portfolio: [angelcruzgtur.com](https://angelcruzgtur.com)
+
 
 ## 🌐 Socials:
 [![Website](https://img.shields.io/badge/Website-angelcruzgtur.com-black?logo=googlechrome&logoColor=white)](https://angelcruzgtur.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angel-cruz-gtur/)
